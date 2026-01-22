@@ -3,16 +3,396 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coffee Shop</title>
+    <meta name="description" content="Riverstone Coffee serves espresso, slow brews, and fresh pastries in a warm neighborhood cafe.">
+    <title>Riverstone Coffee</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h1>Welcome to the Coffee Shop</h1>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#home">
+                <span class="logo-mark">R</span>
+                Riverstone Coffee
+            </a>
+            <nav class="site-nav" id="site-nav">
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#process">Our craft</a>
+                <a href="#visit">Visit</a>
+                <a href="#order">Order</a>
+            </nav>
+            <div class="header-actions">
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+                <a class="button button-primary" href="#order">Order ahead</a>
+            </div>
+        </div>
     </header>
-    <main>
-        <p>Our coffee is the best in town!</p>
+
+    <main id="main">
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">Neighborhood coffee bar</p>
+                    <h1>Crafted espresso, slow brews, and pastries baked every morning.</h1>
+                    <p>
+                        Start your day with small batch coffee roasted for clarity and balance.
+                        Pair it with warm pastries, seasonal specials, and a calm space to meet,
+                        work, or unwind.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#menu">Explore the menu</a>
+                        <a class="button button-secondary" href="#visit">Plan a visit</a>
+                    </div>
+                    <div class="hero-highlights">
+                        <div>
+                            <h3>Weekly single-origin</h3>
+                            <p>Rotating roast profiles with tasting notes posted daily.</p>
+                        </div>
+                        <div>
+                            <h3>House-made syrups</h3>
+                            <p>Vanilla bean, brown sugar, and spiced honey.</p>
+                        </div>
+                        <div>
+                            <h3>Warm hospitality</h3>
+                            <p>Friendly baristas and cozy seating from open to close.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image">
+                        <span class="steam steam-one"></span>
+                        <span class="steam steam-two"></span>
+                        <span class="steam steam-three"></span>
+                    </div>
+                    <div class="hero-card">
+                        <span class="tag">Seasonal pick</span>
+                        <h3>Brown sugar oat latte</h3>
+                        <p>Oat milk, cinnamon, and a silky espresso finish.</p>
+                        <div class="card-footer">
+                            <span class="price">$5.25</span>
+                            <button class="link-button" type="button">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section menu" id="menu">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="eyebrow">Signature menu</p>
+                        <h2>Everything brewed with care.</h2>
+                        <p class="section-lead">
+                            Choose espresso classics, pour overs, and pastries made in house each morning.
+                        </p>
+                    </div>
+                    <div class="menu-filter" role="tablist" aria-label="Menu categories">
+                        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+                        <button class="filter-button" type="button" data-filter="espresso" aria-pressed="false">Espresso</button>
+                        <button class="filter-button" type="button" data-filter="brew" aria-pressed="false">Brewed</button>
+                        <button class="filter-button" type="button" data-filter="pastry" aria-pressed="false">Pastry</button>
+                    </div>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="menu-item" data-category="espresso">
+                        <h3>Riverstone latte</h3>
+                        <p>Double espresso, silky milk, and house vanilla.</p>
+                        <div class="menu-meta">
+                            <span>12 oz</span>
+                            <span>$4.50</span>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="espresso">
+                        <h3>Mocha cloud</h3>
+                        <p>Dark chocolate, espresso, and cocoa dust.</p>
+                        <div class="menu-meta">
+                            <span>12 oz</span>
+                            <span>$4.75</span>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="espresso">
+                        <h3>Honey cappuccino</h3>
+                        <p>Foamy, light, and finished with honey.</p>
+                        <div class="menu-meta">
+                            <span>8 oz</span>
+                            <span>$4.25</span>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="brew">
+                        <h3>Pour over of the day</h3>
+                        <p>Single-origin roast with citrus and caramel notes.</p>
+                        <div class="menu-meta">
+                            <span>12 oz</span>
+                            <span>$4.00</span>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="brew">
+                        <h3>Cold brew</h3>
+                        <p>18 hour steep with a smooth finish.</p>
+                        <div class="menu-meta">
+                            <span>16 oz</span>
+                            <span>$4.25</span>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="brew">
+                        <h3>Golden chai</h3>
+                        <p>Black tea, ginger, and warm spices.</p>
+                        <div class="menu-meta">
+                            <span>12 oz</span>
+                            <span>$4.25</span>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="pastry">
+                        <h3>Almond croissant</h3>
+                        <p>Flaky layers with toasted almonds.</p>
+                        <div class="menu-meta">
+                            <span>Daily bake</span>
+                            <span>$3.75</span>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="pastry">
+                        <h3>Morning bun</h3>
+                        <p>Citrus sugar, butter, and cinnamon.</p>
+                        <div class="menu-meta">
+                            <span>Daily bake</span>
+                            <span>$3.50</span>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="pastry">
+                        <h3>Blueberry scone</h3>
+                        <p>Soft crumb with fresh berries.</p>
+                        <div class="menu-meta">
+                            <span>Daily bake</span>
+                            <span>$3.25</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="container about-grid">
+                <div class="about-content">
+                    <p class="eyebrow">Our story</p>
+                    <h2>Inspired by the calm of a morning brew.</h2>
+                    <p>
+                        Riverstone Coffee is a neighborhood gathering place built on fresh roasting,
+                        thoughtful sourcing, and a welcoming atmosphere. We partner with small farms,
+                        roast in small batches, and brew to highlight the flavors of every bean.
+                    </p>
+                    <p>
+                        Stop in for a quiet corner, meet a friend, or grab a quick cup on the way to
+                        your next adventure.
+                    </p>
+                    <div class="about-actions">
+                        <a class="button button-secondary" href="#visit">Visit the cafe</a>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>12</h3>
+                        <p>Rotating single-origin coffees each year.</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>5am</h3>
+                        <p>First batch roasted in house every morning.</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>40+</h3>
+                        <p>Local artists featured on our walls.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section process" id="process">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="eyebrow">Our craft</p>
+                        <h2>From bean to cup.</h2>
+                        <p class="section-lead">
+                            Every drink is built around three steps that keep quality at the center.
+                        </p>
+                    </div>
+                </div>
+                <div class="process-grid">
+                    <div class="process-card">
+                        <h3>Source with care</h3>
+                        <p>We partner with farms that prioritize ethical and sustainable practices.</p>
+                    </div>
+                    <div class="process-card">
+                        <h3>Roast in small batches</h3>
+                        <p>Controlled roasting brings out clarity, sweetness, and balance.</p>
+                    </div>
+                    <div class="process-card">
+                        <h3>Brew to order</h3>
+                        <p>Every cup is hand crafted for aroma, body, and finish.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section order" id="order">
+            <div class="container order-grid">
+                <div>
+                    <p class="eyebrow">Order ahead</p>
+                    <h2>Skip the line and pick up when ready.</h2>
+                    <p class="section-lead">
+                        Place your order and we will have it ready in 15 to 20 minutes.
+                    </p>
+                    <ul class="order-list">
+                        <li>Pickup window available from 7am to 3pm daily.</li>
+                        <li>Customize milk, sweetness, and extra shots.</li>
+                        <li>Text updates when your order is ready.</li>
+                    </ul>
+                </div>
+                <form class="order-form">
+                    <label>
+                        Full name
+                        <input type="text" name="name" placeholder="Jordan Lee" required>
+                    </label>
+                    <label>
+                        Drink of choice
+                        <input type="text" name="drink" placeholder="Riverstone latte" required>
+                    </label>
+                    <label>
+                        Pickup time
+                        <input type="time" name="pickup" required>
+                    </label>
+                    <label>
+                        Notes
+                        <textarea name="notes" rows="3" placeholder="Oat milk, extra hot."></textarea>
+                    </label>
+                    <button class="button button-primary" type="submit">Place order</button>
+                    <p class="form-message" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="section visit" id="visit">
+            <div class="container visit-grid">
+                <div class="visit-card">
+                    <p class="eyebrow">Visit</p>
+                    <h2>Come in for a cup.</h2>
+                    <p class="section-lead">
+                        214 Market Street, North Harbor, CA
+                    </p>
+                    <div class="hours">
+                        <div>
+                            <h3>Weekdays</h3>
+                            <p>6:30am to 6:00pm</p>
+                        </div>
+                        <div>
+                            <h3>Weekends</h3>
+                            <p>7:00am to 5:00pm</p>
+                        </div>
+                        <div>
+                            <h3>Contact</h3>
+                            <p>(555) 019-8821</p>
+                            <p>hello@riverstonecoffee.com</p>
+                        </div>
+                    </div>
+                    <a class="button button-secondary" href="mailto:hello@riverstonecoffee.com">Email us</a>
+                </div>
+                <div class="visit-card map-card">
+                    <div class="map-placeholder">
+                        <div>
+                            <p class="map-title">Find us in the Harbor District</p>
+                            <p>Two blocks from the waterfront and the central market.</p>
+                        </div>
+                    </div>
+                    <div class="map-footer">
+                        <span>Free parking behind the cafe after 2pm.</span>
+                        <a class="link-button" href="#order">Start an order</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="eyebrow">Community love</p>
+                        <h2>What guests are saying.</h2>
+                        <p class="section-lead">Fresh flavors, friendly faces, and calm mornings.</p>
+                    </div>
+                </div>
+                <div class="testimonial-grid">
+                    <article class="testimonial-card">
+                        <p>"The pour over is always spot on, and the team remembers my name."</p>
+                        <h3>Sam W.</h3>
+                        <span>Local designer</span>
+                    </article>
+                    <article class="testimonial-card">
+                        <p>"Great for remote work. Plenty of outlets, and the cold brew is strong."</p>
+                        <h3>Riley B.</h3>
+                        <span>Product manager</span>
+                    </article>
+                    <article class="testimonial-card">
+                        <p>"Their almond croissant is the best in town. Warm and buttery every time."</p>
+                        <h3>Alex M.</h3>
+                        <span>Neighborhood regular</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta" aria-label="Newsletter sign up">
+            <div class="container cta-card">
+                <div>
+                    <p class="eyebrow">Stay in the loop</p>
+                    <h2>Get monthly roasts and events.</h2>
+                    <p class="section-lead">Join our newsletter for seasonal specials and community nights.</p>
+                </div>
+                <form class="cta-form">
+                    <input type="email" name="email" placeholder="you@email.com" required>
+                    <button class="button button-primary" type="submit">Sign up</button>
+                    <p class="form-message" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="logo footer-logo" href="#home">
+                    <span class="logo-mark">R</span>
+                    Riverstone Coffee
+                </a>
+                <p>Warm coffee, bright mornings, and good company.</p>
+            </div>
+            <div>
+                <h3>Visit</h3>
+                <p>214 Market Street</p>
+                <p>North Harbor, CA</p>
+                <p>hello@riverstonecoffee.com</p>
+            </div>
+            <div>
+                <h3>Hours</h3>
+                <p>Mon to Fri: 6:30am to 6:00pm</p>
+                <p>Sat to Sun: 7:00am to 5:00pm</p>
+            </div>
+            <div>
+                <h3>Follow</h3>
+                <p>Instagram</p>
+                <p>Facebook</p>
+                <p>TikTok</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright (c) <span data-year></span> Riverstone Coffee. All rights reserved.</p>
+        </div>
+    </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
